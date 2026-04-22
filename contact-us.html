@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Us — Savoria Bistro</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wrapper">
+        <img src="../Media/logo.png" alt="Savoria Logo" class="logo-img">
+        <div>
+          <h1>Savoria Bistro</h1>
+          <p class="tagline">We'd Love to Hear From You</p>
+        </div>
+      </a>
+      <button id="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav id="main-nav"> 
+        <ul>
+          <li><a href="/html/index.html">Home</a></li>
+          <li><a href="/html/menu.html">Menu</a></li>
+          <li><a href="/html/reservation.html">Reservation</a></li>
+          <li><a href="/html/contact-us.html" class="active">Contact</a></li>
+          <li><a href="/html/about-us.html">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container contact-layout">
+      
+      <div class="contact-column">
+        <h2>Contact Information</h2>
+        <p>We are happy to answer any questions you have or provide you with an estimate. Just send us a message in the form below.</p>
+        
+        <div class="contact-block first">
+          <h4 class="contact-subtitle">📍 Address</h4>
+          <p>King Abdulaziz Road, Al-Shati District,<br>Jeddah 21411, Saudi Arabia</p>
+        </div>
+        
+        <div class="contact-block">
+          <h4 class="contact-subtitle">📞 Phone</h4>
+          <p>+966 12 345 6789</p>
+        </div>
+
+        <div class="contact-block">
+          <h4 class="contact-subtitle">📧 Email</h4>
+          <p>info@savoria-bistro.com</p>
+        </div>
+      </div>
+
+      <div class="contact-column">
+        <form action="http://localhost:3000/contact" method="POST">
+          <h3>Send us a Message</h3>
+          <label>First Name*</label><input type="text" name="firstName" required>
+          <label>Last Name*</label><input type="text" name="lastName" required>
+          
+          <label>Gender*</label>
+          <select name="gender" class="mb-15">
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select>
+
+          <label>Mobile*</label><input type="tel" name="mobile" pattern="[0-9]{10}" placeholder="05XXXXXXXX" required>
+          <label>Date of Birth*</label><input type="date" name="dob" required>
+          <label>Email*</label><input type="email" name="email" required>
+          
+          <label>Language*</label>
+          <select name="language" required>
+            <option value="English">English</option>
+            <option value="Arabic">Arabic</option>
+            <option value="French">French</option>
+          </select>
+
+          <label>Message*</label>
+          <textarea name="message" rows="4" required></textarea>
+          
+          <button type="submit">Submit Inquiry</button>
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2025 Savoria Bistro. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../JS/main.js"></script>
+</body>
+</html>

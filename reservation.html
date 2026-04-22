@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Savoria Bistro — Reservation</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wrapper">
+        <img src="../Media/logo.png" alt="Savoria Logo" class="logo-img">
+        <div>
+          <h1>Savoria Bistro</h1>
+          <p class="tagline">Book Your Table</p>
+        </div>
+      </a>
+      <button id="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="/html/index.html">Home</a></li>
+          <li><a href="/html/menu.html">Menu</a></li>
+          <li><a href="/html/reservation.html" class="active">Reservation</a></li>
+          <li><a href="/html/contact-us.html">Contact</a></li>
+          <li><a href="/html/about-us.html">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h2>Reserve a Table</h2>
+      <p style="text-align: center;">Join us for an unforgettable dining experience.</p>
+
+      <form id="reservation-form" action="http://localhost:3000/reserve" method="POST">
+        <label for="firstName">First Name*</label>
+        <input type="text" id="firstName" name="firstName" required maxlength="30" placeholder="John">
+
+        <label for="lastName">Last Name*</label>
+        <input type="text" id="lastName" name="lastName" required maxlength="30" placeholder="Doe">
+
+        <label for="phone">Mobile Number*</label>
+        <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="05XXXXXXXX">
+
+        <label for="date">Date*</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="time">Time*</label>
+        <select id="time" name="time" required>
+          <option value="">Select a time</option>
+          <option value="16:00">4:00 PM</option>
+          <option value="17:00">5:00 PM</option>
+          <option value="18:00">6:00 PM</option>
+          <option value="19:00">7:00 PM</option>
+          <option value="20:00">8:00 PM</option>
+          <option value="21:00">9:00 PM</option>
+          <option value="22:00">10:00 PM</option>
+          <option value="23:00">11:00 PM</option>
+        </select>
+
+        <label for="guests">Number of Guests*</label>
+        <input type="number" id="guests" name="guests" min="1" max="10" required>
+
+        <button type="submit">Confirm Reservation</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2025 Savoria Bistro. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../JS/main.js"></script>
+</body>
+</html>
